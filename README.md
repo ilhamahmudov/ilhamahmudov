@@ -13,7 +13,7 @@
 <!-- Buttons -->
 <p align="center">
   <a href="https://ilhamahmudov.github.io"><img src="https://img.shields.io/badge/Portfolio-FF2E88?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/ilham-mahmudov-a80052231"><img src="https://img.shields.io/badge/LinkedIn-1E0B3D?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ilham-mahmudov-a80052231"><img src="https://img.shields.io/badge/LinkedIn-1E0B3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0iIzAwRjBGRiIvPjxjaXJjbGUgY3g9IjYiIGN5PSI1LjYiIHI9IjIuMSIgZmlsbD0iIzFFMEIzRCIvPjxyZWN0IHg9IjQuMiIgeT0iOSIgd2lkdGg9IjMuNiIgaGVpZ2h0PSIxMSIgZmlsbD0iIzFFMEIzRCIvPjxwYXRoIGZpbGw9IiMxRTBCM0QiIGQ9Ik0xMC4yIDloMy40djEuNWMuNi0xIDEuOC0xLjggMy40LTEuOCAyLjkgMCAzLjYgMS45IDMuNiA0LjVWMjBoLTMuNnYtNi4xYzAtMS40LS4zLTIuNC0xLjctMi40LTEuNCAwLTIuMSAxLTIuMSAyLjVWMjBoLTMuNnoiLz48L3N2Zz4K" alt="LinkedIn"/></a>
   <a href="mailto:mahmudov.ilham23@gmail.com"><img src="https://img.shields.io/badge/Email-FF9A3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -44,7 +44,7 @@
     <td>
       <a href="https://github.com/ilhamahmudov/tv-launcher"><b>📺 tv-launcher</b></a><br/>
       A clean, ad-free home screen for Google TV: apps sorted by how often you use them,
-      three themes and full remote-control navigation. No internet permission, no analytics.<br/>
+      four themes (Clean, Cyberpunk, Pixel World, I fruit) and full remote-control navigation. No internet permission, no analytics.<br/>
       <sub><code>Kotlin</code> · <code>Jetpack Compose for TV</code> · <code>DataStore</code></sub>
     </td>
   </tr>
