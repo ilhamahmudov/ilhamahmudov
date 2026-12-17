@@ -4,7 +4,10 @@ The images in the profile README, drawn in the same style as the portfolio site
 (https://ilhamahmudov.github.io). They are saved in this repo so they load from GitHub itself,
 which ad blockers don't block.
 
-They are made by `make_images.py`:
+`skill-icons.svg` comes from skillicons.dev (https://github.com/tandpfun/skill-icons, MIT licence):
+https://skillicons.dev/icons?i=python,postgres,js,html,css,kotlin,androidstudio,git,github,linux,pycharm
+
+The others are made by `make_images.py`:
 
     python -m venv venv && venv/bin/pip install fonttools brotli
     venv/bin/python make_images.py FONT_DIR assets

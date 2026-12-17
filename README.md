@@ -22,6 +22,11 @@
 <p align="center">
   <img src="assets/skills.svg" alt="Odoo and backend: Python, Odoo 19 ORM, security and record rules, QWeb reports, accounting integration, PostgreSQL, automated tests. Frontend: Odoo views, OWL, JavaScript, HTML and CSS. Android: Kotlin, Jetpack Compose, Compose for TV, DataStore, Gradle. Tools: Git, Linux, PyCharm, Android Studio, AI coding agents." width="100%"/>
 </p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="assets/skill-icons.svg" alt="Python, PostgreSQL, JavaScript, HTML, CSS, Kotlin, Android Studio, Git, GitHub, Linux, PyCharm"/>
+  </a>
+</p>
 
 ### Featured project
 
