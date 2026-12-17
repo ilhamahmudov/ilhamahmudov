@@ -1,12 +1,25 @@
 # Profile images
 
-Saved copies of the images in the profile README, so they load from this repo instead of from outside
-image services (which some ad blockers block, and which can be slow or down). Made with:
+The images in the profile README, drawn in the same style as the portfolio site
+(https://ilhamahmudov.github.io). They are saved in this repo so they load from GitHub itself,
+which ad blockers don't block.
 
-- `header-wave.svg`, `footer-wave.svg`: capsule-render (https://github.com/kyechan99/capsule-render).
-  In `header-wave.svg` the `&` in "Odoo & Python" was escaped as `&amp;`, which the service leaves out.
-- `typing.svg`: readme-typing-svg (https://github.com/DenverCoder1/readme-typing-svg)
-- `badge-*.svg`: shields.io (https://shields.io). `badge-linkedin.svg` has its own small "in" icon.
-- `skills.svg`: skillicons.dev (https://github.com/tandpfun/skill-icons)
+They are made by `make_images.py`:
 
-To change one, make it again on that service and save the result here under the same name.
+    python -m venv venv && venv/bin/pip install fonttools brotli
+    venv/bin/python make_images.py FONT_DIR assets
+
+`FONT_DIR` needs `ChakraPetch-Bold.ttf`, `ChakraPetch-SemiBold.ttf` and `IBMPlexSans.ttf`
+(the variable font) from Google Fonts. To change a text, edit it in the script and run it again.
+
+## Fonts
+
+Each image embeds a small subset of Chakra Petch (Copyright 2018 The Chakra Petch Project Authors)
+and IBM Plex Sans (Copyright 2017 IBM Corp., Reserved Font Name "Plex"), both under the
+SIL Open Font License 1.1 (https://openfontlicense.org). Because the subsets are modified copies,
+they are renamed "Profile Display" and "Profile Text", as the licence requires.
+
+## Motion
+
+The name glitches briefly every 8 seconds, the status square pulses, a faint scan line moves down
+the header and the footer caret blinks. All of it stops when the viewer's device asks for reduced motion.

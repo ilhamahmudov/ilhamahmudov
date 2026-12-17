@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="44" viewBox="0 0 108 44" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<style>@font-face{font-family:'pd-semi';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAALYAA4AAAAABXwAAAKFAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgUYcMAZgAGQRCAqCYIIaATYCJAMkCxQABCAFfgcgGy0EUZTtyV0QPw9scIdypdk8BJlI6L78sxlkEC5EH3vyUQTRWlk9uw8AQUWEioBVouKAjSGypNjGJQ5I5o7fzz2b3W2ePHoVccTePiIeknfaQkE88xdJy0Syz1g//8MB/veWbjfIQD/CgCd84t6AJpiGAWY27BIKKLqBehFDUO36ne43YVpKfkWBSkASklIhUK6PUbJpM+Yt07hz3cHdGg9uXbdNoxwKhQKxY9P+3UoRCLmkVFJunKRVjq56CjmFfyCETELIFQkhQ5L0kmOICXIZQOFrAEASipQiFMtkQrqQsA/R+xlAu8qulgHkaWjqKyJdWirmLsRqQyIMJQAC9mvqtLndvdTd7uzL/7fkX9IIBMSvNER3GRIyNMoEGuUWoVatDN3NNs8m2+ywu0CKje/aIw/cdctN1wtsKURBNaAM1KMcK3ACkAMIIUmSEHlSa9RbtXphMq+ggG6aiFFyibPc1OgMSEnnIEtyetA0S4wkhwWKZMa4Q/NdW6EFzJEszCA7fg6GEmcUmAMCC0gkzjLgeZhh0FYvh5ekpl4qqxt/ZMRGeH3jt5yyn40OpiYn1Y/VvvLQrVwN/gdGrEfWNyybGz/bE7NvUd9pcXXVwf21naedGskspu9z99ODnGW9fb/OTHq178q6m+cev3+Hy+9W3u8z6efeiuXLb2/dvbhvf/PyLVt77QMCwZ2ir9SM+6vXZd/g8+m1H+Hr7FkXjCR1SyOUSCD43pSWBlB5j8B4WZpveZQQ5eam3maESyoaqeM49anJaZbJAmWaJSzlRshEXiZ0ZQtJta6Q68qaxTr1s8h+e2y2zU6bdDfNNgfstdM6xyyxyRaHRsf+eFvlDKbCvYYAAAA=) format('woff2');}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path d="M0.5,0.5 H97.5 L107.5,10.5 V43.5 H10.5 L0.5,33.5 Z" fill="#0A0716" stroke="#00F0FF" stroke-opacity="0.55"/>
+<text x="54.0" y="28.5" font-family="'pd-semi',sans-serif" font-size="16" font-weight="600" fill="#ECE8F7" text-anchor="middle">LinkedIn</text>
+</svg>
